@@ -1,10 +1,12 @@
 import streamlit as st
 import pandas as pd
+import os
 import requests
 import plotly.express as px
 import plotly.graph_objects as go
 
-API = "http://127.0.0.1:8000"
+API = os.getenv("API_URL", "http://127.0.0.1:8000")
+
 st.set_page_config(page_title="Customer Churn Intelligence", page_icon="📊", layout="wide")
 
 
